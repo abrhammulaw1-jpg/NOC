@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOC Logistics</string>
+    <string name="sign_in">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="shipper_role">Shipper</string>
+    <string name="driver_role">Driver</string>
+    <string name="post_cargo">Post Cargo</string>
+    <string name="open_loads">Open Loads</string>
+    <string name="my_orders">Transport Orders</string>
+    <string name="send_gps_ping">Send Live GPS Ping</string>
+    <string name="pay_etb_escrow">Pay ETB Escrow</string>
+    <string name="confirm_pickup">Confirm Pickup</string>
+    <string name="confirm_delivery">Confirm Delivery</string>
+    <string name="gps_tracking_active">Background Trip GPS Active</string>
+    <string name="gps_permission_needed">Location permission required for live tracking</string>
+    <string name="gps_disabled_msg">Device GPS is turned off. Enable Location Services.</string>
+    <string name="sync_offline_queue">Sync Queued GPS Points</string>
+    <string name="verify_payment_status">Verify Gateway Status</string>
+</resources>

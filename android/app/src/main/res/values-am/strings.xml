@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOC ሎጂስቲክስ</string>
+    <string name="sign_in">ይግቡ</string>
+    <string name="register">አዲስ መለያ</string>
+    <string name="shipper_role">ላኪ (Shipper)</string>
+    <string name="driver_role">አሽከርካሪ (Driver)</string>
+    <string name="post_cargo">ጭነት ይለጥፉ</string>
+    <string name="open_loads">ክፍት ጭነቶች</string>
+    <string name="my_orders">የትራንስፖርት ትዕዛዞች</string>
+    <string name="send_gps_ping">የቀጥታ GPS ቦታ ይላኩ</string>
+    <string name="pay_etb_escrow">በብር (ETB) ይክፈሉ</string>
+    <string name="confirm_pickup">መነሻ ያረጋግጡ</string>
+    <string name="confirm_delivery">መድረሱን ያረጋግጡ</string>
+    <string name="gps_tracking_active">የጉዞ GPS ክትትል ንቁ ነው</string>
+    <string name="gps_permission_needed">ለቀጥታ ክትትል የGPS ፈቃድ ያስፈልጋል</string>
+    <string name="gps_disabled_msg">የስልኩ GPS ጠፍቷል። እባክዎ የቦታ አገልግሎትን ያብሩ።</string>
+    <string name="sync_offline_queue">የተጠራቀመ GPS ላክ</string>
+    <string name="verify_payment_status">የክፍያ ሁኔታ አረጋግጥ</string>
+</resources>

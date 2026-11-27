@@ -1,0 +1,6 @@
+{
+  "name": "NOC Logistics — Unified Ethiopian Freight & Transport Platform",
+  "description": "Production-oriented logistics and transportation marketplace uniting Android, Public Website, and Admin Dashboard on a single shared backend, relational database, and ETB payment engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

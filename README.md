@@ -1,11 +1,10 @@
-<div align="center">
+# NOC Logistics Platform — Unified Monorepo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+One shared backend, one relational database schema, and three connected client platforms:
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- `/backend` + `/server.ts` — Express REST API (`/api/v1/*`), JWT + Refresh Token Auth, RBAC, ETB Payment Escrow (Chapa, Telebirr, Bank Transfer), Audit Logs, Backups, and Real-Time WebSocket Hub (`/ws`).
+- `/database/schema.sql` — Canonical PostgreSQL DDL schema shared across all modules.
+- `/src/website` (documented in `/website`) — Responsive React + TypeScript Public Marketplace, Shipper/Driver Workspace, and Ethiopia Corridor GPS Map.
+- `/src/admin` (documented in `/admin`) — Secure Admin-Only Control Panel for Verification, ETB Escrow Release, Reports, Audit Logs, and Backups.
+- `/android` — Complete Kotlin + Jetpack Compose Android Studio project for Shippers and Drivers connecting to `/api/v1/*` and `/ws`.
+- `/docs/API_SPECIFICATION.md` — Unified REST & WebSocket contract.
